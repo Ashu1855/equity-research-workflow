@@ -1,10 +1,22 @@
 # Equity Research Workflow
 
+<a href="https://github.com/Ashu1855/equity-research-workflow/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Ashu1855/equity-research-workflow/actions/workflows/ci.yml/badge.svg?branch=main"></a> · <a href="https://github.com/Ashu1855/equity-research-workflow/releases/latest">最新版本</a> · Python 3.10+ · [Apache-2.0](LICENSE)
+
 [English](README.en.md) · [流程图与使用教程](文档/使用教程.md) · [完整公司案例](examples/demo/深度分析.md)
 
-面向 AI 助手和研究者的上市公司基本面研究工作流。目标是让读者能从研究判断回到原始披露，核对计算，并在下一期报告发布后复查判断。
+用 Python 和 Markdown 做可复核的上市公司基本面研究。研究者和 AI 助手可以从结论回查证据、复算财务变化，在下一份披露出现后复查当初的判断。
+
+**8 个研究阶段** · **35 项主稿检查** · **20 个试读问题** · 核心工具只需 Python 标准库
 
 **多卖了两成滤芯，为什么毛利少了两成？** 在[虚构案例](examples/demo/案例资料.md)中，练习厂每件毛利从 3 元降到 2 元。按旧毛利，多卖 20 万件能多赚 60 万元。但 120 万件每件少赚 1 元，又损失 120 万元。顺着[主稿](examples/demo/深度分析.md)可以复算这笔账，再看为什么仍无法断言是大客户压价。
+
+![虚构案例，单位为百万元。上年毛利 3.00，销量贡献 0.60，价格影响负 1.20，本年毛利 2.40。](examples/demo/gross-profit.svg)
+
+| 想做什么 | 从这里开始 |
+|---|---|
+| 用五分钟复算图中差额 | [量价演练](文档/V7研究演练.md) · [原始数据](examples/demo/原表.csv) |
+| 让 AI 助手按阶段研究 | [研究总控](.agents/skills/stock-research/SKILL.md) · [企业研究方法](文档/V7企业研究方法.md) |
+| 检查一项判断何时被撤回 | [事前记录与试读清单](examples/demo/深度输入清单.md) |
 
 ## 从一笔生意开始
 
@@ -74,4 +86,4 @@
 
 此版本包含研究指引、模板、离线计算与复核工具。未包含真实研究库、数据下载、双仓登记、远程同步或网页发布。新增文件默认被 Git 忽略。提交前检查放行列表、暂存内容与作者信息。
 
-本地预览版，采用 [Apache License 2.0](LICENSE)。详见[贡献与公开前检查](CONTRIBUTING.md)。在仓库根目录运行 `python -X utf8 脚本/check_public.py` 检查候选文件。暂存后加 `--index` 核对即将提交的内容。检查依赖 Git，离线研究示例仍只需要 Python。
+项目采用 [Apache License 2.0](LICENSE)。详见[贡献与公开前检查](CONTRIBUTING.md)。在仓库根目录运行 `python -X utf8 脚本/check_public.py` 检查候选文件。暂存后加 `--index` 核对即将提交的内容。检查依赖 Git，离线研究示例仍只需要 Python。

@@ -1,10 +1,20 @@
 # Equity Research Workflow
 
+<a href="https://github.com/Ashu1855/equity-research-workflow/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Ashu1855/equity-research-workflow/actions/workflows/ci.yml/badge.svg?branch=main"></a> · <a href="https://github.com/Ashu1855/equity-research-workflow/releases/latest">Latest release</a> · Python 3.10+ · [Apache-2.0](LICENSE)
+
 [中文](README.md) · [Worked example](examples/demo/深度分析.md) · [Workflow and tutorial](文档/使用教程.md)
 
 A small, offline toolkit for analysts and AI assistants working with Chinese company reports. Trace a claim to its supporting evidence, check the arithmetic, then revisit the claim using only information recorded by a chosen date.
 
 **Start with a puzzle.** A fictional filter manufacturer sold 20% more units. Gross profit fell from CNY 3 million to CNY 2.4 million. Each unit earned CNY 2 instead of CNY 3. Did a customer negotiate a discount, or did buyers shift toward cheaper models? The accounts show what changed. To distinguish the two explanations, compare prices for the same customer and model after rebates.
+
+![Gross profit in CNY millions. Volume added 0.60 and lower prices cost 1.20, taking gross profit from 3.00 to 2.40.](examples/demo/gross-profit.svg)
+
+| Goal | Start here |
+|---|---|
+| Reproduce the numbers | [Source data](examples/demo/原表.csv) · [Walkthrough](文档/V7研究演练.md) |
+| Guide an AI assistant through eight stages | [Controller](.agents/skills/stock-research/SKILL.md) · [Research method](文档/V7企业研究方法.md) |
+| See when a claim was withdrawn | [Decision history and reading checklist](examples/demo/深度输入清单.md) |
 
 ## Run the example
 
@@ -53,7 +63,7 @@ Only init creates the case folder and copies the templates. It refuses to overwr
 
 ## Scope
 
-This local preview excludes private research, data acquisition, account integrations and publishing. Git ignores private/ and outputs/ by default. Review any files before sharing them.
+The toolkit excludes private research, data acquisition, account integrations and publishing. Git ignores private/ and outputs/ by default. Review any files before sharing them.
 
 ## Contributing and license
 

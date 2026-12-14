@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 322" width="960" height="322" role="img" aria-labelledby="title desc">
+  <title id="title">Gross profit bridge · 2024 to 2025</title>
+  <desc id="desc">Fictional example in CNY millions. Gross profit of 3.0 plus a volume gain of 0.6 less a price impact of 1.2 leaves 2.4.</desc>
+  <rect width="960" height="322" rx="14" fill="#101e36"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#f5f8ff">
+    <text x="40" y="41" font-size="24" font-weight="700">Gross profit bridge</text>
+    <text x="920" y="40" text-anchor="end" fill="#b9c8e2" font-size="16">FICTIONAL CASE  /  CNY MILLIONS</text>
+    <path d="M40 61H920 M40 265H920" stroke="#415370"/>
+    <g stroke="#afc1dc" stroke-width="1.5" stroke-dasharray="5 5">
+      <path d="M218 130H302 M438 103H522 M658 157H742"/>
+    </g>
+    <rect x="82" y="130" width="136" height="135" fill="#769edb"/>
+    <rect x="302" y="103" width="136" height="27" fill="#61caff"/>
+    <rect x="522" y="103" width="136" height="54" fill="#ff986d"/>
+    <rect x="742" y="157" width="136" height="108" fill="#b7cefa"/>
+    <g font-size="23" font-weight="700" text-anchor="middle">
+      <text x="150" y="118">3.00</text>
+      <text x="370" y="92" fill="#80d7ff">+0.60</text>
+      <text x="590" y="92" fill="#ffb18e">−1.20</text>
+      <text x="810" y="145">2.40</text>
+    </g>
+    <g font-size="18" fill="#d7e2f7" text-anchor="middle">
+      <text x="150" y="296">2024</text>
+      <text x="370" y="296">Volume</text>
+      <text x="590" y="296">Price</text>
+      <text x="810" y="296">2025</text>
+    </g>
+  </g>
+</svg>
