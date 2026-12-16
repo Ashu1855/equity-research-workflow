@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 478" width="900" height="478" role="img" aria-labelledby="title desc">
+  <title id="title">多卖两成，毛利却少两成</title>
+  <desc id="desc">毛利从 3.00 百万元降到 2.40 百万元。销量增加贡献 0.60，售价下降减少 1.20。</desc>
+  <rect x="1" y="1" width="898" height="476" rx="19" fill="#f7f3ec" stroke="#d9d0c2" stroke-width="2"/>
+  <path d="M30 31v73" stroke="#a45546" stroke-width="3.5" stroke-linecap="round"/>
+  <g fill="#213047" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif">
+    <text x="49" y="38" fill="#715447" font-size="16" font-weight="700" letter-spacing="1.5">01 / 利润复算</text>
+    <text x="49" y="80" font-size="40" font-weight="740">多卖两成，毛利却少两成</text>
+    <text x="50" y="107" font-size="18" fill="#4d5967">虚构滤芯厂案例  ·  单位：百万元</text>
+    <rect x="707" y="27" width="149" height="81" rx="10" fill="#efe0d9"/>
+    <text x="781.5" y="53" text-anchor="middle" font-size="15" font-weight="650" fill="#793e34">毛利净变化</text>
+    <text x="781.5" y="88" text-anchor="middle" font-size="34" font-weight="750" fill="#793e34">−20%</text>
+  </g>
+  <path d="M43 128H857 M43 215H857 M43 265H857 M43 315H857 M43 370H857 M43 429H857" stroke="#d9d1c5" stroke-width="1"/>
+  <g stroke="#86817b" stroke-width="1.5" stroke-dasharray="5 5">
+    <line x1="206" x2="294" y1="205" y2="205" />
+    <line x1="402" x2="490" y1="172" y2="172" />
+    <line x1="598" x2="686" y1="238" y2="238" />
+  </g>
+  <g>
+    <rect x="98" y="205" width="108" height="165" rx="3" fill="#293a56" />
+    <rect x="294" y="172" width="108" height="33" rx="3" fill="#6f5686" />
+    <rect x="490" y="172" width="108" height="66" rx="3" fill="#a45546" />
+    <rect x="686" y="238" width="108" height="132" rx="3" fill="#293a56" />
+  </g>
+  <g font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-variant-numeric="tabular-nums" font-size="29" font-weight="750">
+    <text x="152" y="187" fill="#1e3047">3.00</text>
+    <text x="348" y="155" fill="#59476e">+0.60</text>
+    <text x="544" y="155" fill="#8c3b2e">−1.20</text>
+    <text x="740" y="220" fill="#1e3047">2.40</text>
+  </g>
+  <g fill="#25344b" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-size="21" font-weight="650">
+    <text x="152" y="407">2024 年毛利</text>
+    <text x="348" y="407">销量增加</text>
+    <text x="544" y="407">售价下降</text>
+    <text x="740" y="407">2025 年毛利</text>
+  </g>
+  <circle cx="53" cy="451" r="4" fill="#a45546"/>
+  <text x="67" y="457" fill="#4d5967" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="17">销量涨了两成，单价下降吃掉的毛利更多。</text>
+</svg>

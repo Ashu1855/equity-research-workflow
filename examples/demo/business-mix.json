@@ -1,0 +1,12 @@
+{
+  "period": "2025年（虚构案例）",
+  "basis": "案例主营业务收入",
+  "unit": "万元",
+  "total": "1080.00",
+  "source_label": "练习厂年度原表（虚构示例）",
+  "source": "https://github.com/Ashu1855/equity-research-workflow/blob/main/examples/demo/原表.csv",
+  "items": [
+    {"name": "滤芯销售", "amount": "1080.00", "note": "练习厂报告口径"},
+    {"name": "售后服务（如有）", "amount": null, "note": "示例未单列，不视为零"}
+  ]
+}

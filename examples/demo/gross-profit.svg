@@ -1,29 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 322" width="960" height="322" role="img" aria-labelledby="title desc">
-  <title id="title">Gross profit bridge · 2024 to 2025</title>
-  <desc id="desc">Fictional example in CNY millions. Gross profit of 3.0 plus a volume gain of 0.6 less a price impact of 1.2 leaves 2.4.</desc>
-  <rect width="960" height="322" rx="14" fill="#101e36"/>
-  <g font-family="Arial,Helvetica,sans-serif" fill="#f5f8ff">
-    <text x="40" y="41" font-size="24" font-weight="700">Gross profit bridge</text>
-    <text x="920" y="40" text-anchor="end" fill="#b9c8e2" font-size="16">FICTIONAL CASE  /  CNY MILLIONS</text>
-    <path d="M40 61H920 M40 265H920" stroke="#415370"/>
-    <g stroke="#afc1dc" stroke-width="1.5" stroke-dasharray="5 5">
-      <path d="M218 130H302 M438 103H522 M658 157H742"/>
-    </g>
-    <rect x="82" y="130" width="136" height="135" fill="#769edb"/>
-    <rect x="302" y="103" width="136" height="27" fill="#61caff"/>
-    <rect x="522" y="103" width="136" height="54" fill="#ff986d"/>
-    <rect x="742" y="157" width="136" height="108" fill="#b7cefa"/>
-    <g font-size="23" font-weight="700" text-anchor="middle">
-      <text x="150" y="118">3.00</text>
-      <text x="370" y="92" fill="#80d7ff">+0.60</text>
-      <text x="590" y="92" fill="#ffb18e">−1.20</text>
-      <text x="810" y="145">2.40</text>
-    </g>
-    <g font-size="18" fill="#d7e2f7" text-anchor="middle">
-      <text x="150" y="296">2024</text>
-      <text x="370" y="296">Volume</text>
-      <text x="590" y="296">Price</text>
-      <text x="810" y="296">2025</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 478" width="900" height="478" role="img" aria-labelledby="title desc">
+  <title id="title">More units. Less profit.</title>
+  <desc id="desc">Gross profit fell from 3.00 to 2.40 million yuan. Another 0.60 million from volume was offset by a loss of 1.20 million from lower prices.</desc>
+  <rect x="1" y="1" width="898" height="476" rx="19" fill="#f7f3ec" stroke="#d9d0c2" stroke-width="2"/>
+  <path d="M30 31v73" stroke="#a45546" stroke-width="3.5" stroke-linecap="round"/>
+  <g fill="#213047" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif">
+    <text x="49" y="38" fill="#715447" font-size="16" font-weight="700" letter-spacing="1.5">01 / FINANCIAL RECONCILIATION</text>
+    <text x="49" y="80" font-size="36" font-weight="740">More units. Less profit.</text>
+    <text x="50" y="107" font-size="18" fill="#4d5967">Fictional filter manufacturer  ·  CNY millions</text>
+    <rect x="707" y="27" width="149" height="81" rx="10" fill="#efe0d9"/>
+    <text x="781.5" y="53" text-anchor="middle" font-size="15" font-weight="650" fill="#793e34">NET CHANGE</text>
+    <text x="781.5" y="88" text-anchor="middle" font-size="34" font-weight="750" fill="#793e34">−20%</text>
   </g>
+  <path d="M43 128H857 M43 215H857 M43 265H857 M43 315H857 M43 370H857 M43 429H857" stroke="#d9d1c5" stroke-width="1"/>
+  <g stroke="#86817b" stroke-width="1.5" stroke-dasharray="5 5">
+    <line x1="206" x2="294" y1="205" y2="205" />
+    <line x1="402" x2="490" y1="172" y2="172" />
+    <line x1="598" x2="686" y1="238" y2="238" />
+  </g>
+  <g>
+    <rect x="98" y="205" width="108" height="165" rx="3" fill="#293a56" />
+    <rect x="294" y="172" width="108" height="33" rx="3" fill="#6f5686" />
+    <rect x="490" y="172" width="108" height="66" rx="3" fill="#a45546" />
+    <rect x="686" y="238" width="108" height="132" rx="3" fill="#293a56" />
+  </g>
+  <g font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-variant-numeric="tabular-nums" font-size="29" font-weight="750">
+    <text x="152" y="187" fill="#1e3047">3.00</text>
+    <text x="348" y="155" fill="#59476e">+0.60</text>
+    <text x="544" y="155" fill="#8c3b2e">−1.20</text>
+    <text x="740" y="220" fill="#1e3047">2.40</text>
+  </g>
+  <g fill="#25344b" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-size="21" font-weight="650">
+    <text x="152" y="407">2024 profit</text>
+    <text x="348" y="407">Volume</text>
+    <text x="544" y="407">Lower price</text>
+    <text x="740" y="407">2025 profit</text>
+  </g>
+  <circle cx="53" cy="451" r="4" fill="#a45546"/>
+  <text x="67" y="457" fill="#4d5967" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="17">Volume rose 20%. The lower unit price more than offset it.</text>
 </svg>

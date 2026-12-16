@@ -39,6 +39,16 @@
 !/脚本/v7.py
 !/脚本/v7_review.py
 
+!/examples/demo/gross-profit.zh.svg
+
+!/examples/demo/business-mix.json
+
+!/模板/政策影响专题模板.md
+
+!/脚本/render_business_mix.py
+
+!/tests/test_business_mix.py
+
 .env
 .env.*
 .venv/

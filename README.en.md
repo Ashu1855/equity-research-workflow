@@ -16,6 +16,12 @@ A small, offline toolkit for analysts and AI assistants working with Chinese com
 | Guide an AI assistant through eight stages | [Controller](.agents/skills/stock-research/SKILL.md) · [Research method](文档/V7企业研究方法.md) |
 | See when a claim was withdrawn | [Decision history and reading checklist](examples/demo/深度输入清单.md) |
 
+## What to check before writing
+
+- Separate purchases from sales. Identify the buyer, the person choosing the product, the contracting party, and the payer. After showing the products, add a [comparable revenue mix](文档/V7公司研究写作.md).
+- Compare alternatives for the same purchase using actual supply, sales footprint, and acceptance criteria. Same-date market cap describes listed peers' size, not product share.
+- Look for relevant brokerage research and check material policies against primary sources. Record what you checked even when you do not cite it. Keep the largest operating effects in the main report and use the [policy note template](模板/政策影响专题模板.md) for detail.
+
 ## Run the example
 
 Use Python 3.10 or later from the repository root. No account, package installation or network connection is required. Substitute python3 if needed. Keep the Chinese filenames and the manufacturing lens 制造 as written. The reports, skill instructions, headings recognized by the checker and most CLI output are in Chinese.
