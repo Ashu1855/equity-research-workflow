@@ -1,0 +1,13 @@
+{
+  "evidence": "1ad9769b173739c08b1d1ddc6b1386e8129715190641bcc77f3823a9e6c59587",
+  "opinion": {
+    "reviewer": "模拟独审乙",
+    "blind": true,
+    "thesis": "可清洗产品可能减少一次性采购。",
+    "contrary": "未通过寿命测试，不能视作已成交的替代品。",
+    "refs": [
+      "M"
+    ]
+  },
+  "fingerprint": "81b19c380b845d6b66a712878576b501c9f3be2aa029fea8900edf03ab0bcd00"
+}

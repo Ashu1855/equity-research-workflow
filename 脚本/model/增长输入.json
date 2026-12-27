@@ -1,0 +1,297 @@
+{
+  "company": "示例多业务企业（虚构）",
+  "version": "20251231-v1",
+  "asOf": "2025-12-31",
+  "unit": "亿元",
+  "baseYear": 2025,
+  "baseStatus": "估计",
+  "years": 3,
+  "baseRevenue": 100,
+  "weights": [
+    22,
+    25,
+    26,
+    27
+  ],
+  "segments": [
+    {
+      "name": "研发件",
+      "base": 30,
+      "driver": "market",
+      "industry": [
+        7,
+        6,
+        5
+      ],
+      "premium": [
+        5,
+        4,
+        3
+      ],
+      "ai": {
+        "reach": [
+          10,
+          20,
+          30,
+          40
+        ],
+        "projects": 20,
+        "fewer": 5,
+        "excludedFromIndustry": true,
+        "source": "AI"
+      },
+      "pool": "精密加工",
+      "pricePerCapacity": 0.05,
+      "margin": [
+        34,
+        33,
+        32
+      ],
+      "source": "M",
+      "carry": {
+        "high": 38,
+        "keep": [
+          60,
+          35,
+          15
+        ]
+      },
+      "recurrence": "需求",
+      "marketBase": 300
+    },
+    {
+      "name": "项目件",
+      "base": 40,
+      "source": "P",
+      "driver": "project",
+      "baseUnits": 1000,
+      "teams": [
+        50,
+        53,
+        56
+      ],
+      "perTeam": 2,
+      "iterations": [
+        2,
+        2,
+        2
+      ],
+      "winRate": [
+        50,
+        51,
+        52
+      ],
+      "units": 11,
+      "unit": "万件",
+      "divisor": 10000,
+      "price": [
+        400,
+        405,
+        410
+      ],
+      "pool": "精密加工",
+      "margin": 24
+    },
+    {
+      "name": "配套销售",
+      "driver": "cohort",
+      "unitCase": {
+        "acquisition": 700,
+        "netContribution": [
+          350,
+          450,
+          510
+        ],
+        "customerDiscount": 12
+      },
+      "baseUnits": 30,
+      "base": 30,
+      "openingBuyers": 10,
+      "retention": [
+        80,
+        83,
+        85
+      ],
+      "newBuyers": [
+        2,
+        2,
+        2
+      ],
+      "eligible": [
+        5,
+        6,
+        6
+      ],
+      "conversion": [
+        20,
+        22,
+        23
+      ],
+      "frequency": [
+        3,
+        3.2,
+        3.4
+      ],
+      "ticket": [
+        10000,
+        9900,
+        9800
+      ],
+      "divisor": 10000,
+      "margin": [
+        18,
+        18,
+        19
+      ],
+      "inventory": {
+        "average": [
+          6,
+          6.4,
+          7
+        ],
+        "affected": 40,
+        "markdown": 10,
+        "follow": 50
+      },
+      "source": "C",
+      "unit": "万单"
+    }
+  ],
+  "pools": [
+    {
+      "name": "精密加工",
+      "unit": "万件",
+      "initial": 2000,
+      "usable": 86,
+      "life": 8,
+      "openingCost": 10,
+      "normalVolume": 1600,
+      "early": 25,
+      "projects": [
+        {
+          "name": "二期",
+          "year": 2026,
+          "quarter": 3,
+          "size": 600,
+          "ramp": [
+            40,
+            80,
+            100
+          ],
+          "cost": 5,
+          "prepay": 2,
+          "source": "K",
+          "paid": 0,
+          "committed": 1
+        }
+      ],
+      "remainingLife": 5
+    }
+  ],
+  "region": {
+    "baseline": 20,
+    "overseas": [
+      22,
+      24,
+      26
+    ],
+    "gap": 5
+  },
+  "rates": {
+    "sales": 4,
+    "admin": 3,
+    "finance": 1,
+    "research": 3,
+    "surcharge": 0.5,
+    "losses": 0.7,
+    "other": 0.4,
+    "tax": 18,
+    "minority": 0,
+    "capex": 4,
+    "da": 2,
+    "working": 15
+  },
+  "evidence": [
+    {
+      "id": "M",
+      "coverage": "研发件及基期费率",
+      "kind": "假设",
+      "note": "行业已剔除独立技术冲击，基期100",
+      "source": "虚构经营表 M",
+      "asOf": "2025-10-31",
+      "threshold": "市场低于300",
+      "review": "2026-04-30"
+    },
+    {
+      "id": "AI",
+      "coverage": "技术冲击",
+      "kind": "假设",
+      "note": "新项目增加20%，减少5%迭代",
+      "source": "虚构经营表 AI",
+      "asOf": "2025-10-31",
+      "threshold": "新增项目低于10%",
+      "review": "2026-04-30"
+    },
+    {
+      "id": "P",
+      "coverage": "项目件",
+      "kind": "假设",
+      "note": "合格团队及迭代数",
+      "source": "虚构经营表 P",
+      "asOf": "2025-10-31",
+      "threshold": "承接低于50%",
+      "review": "2026-04-30"
+    },
+    {
+      "id": "C",
+      "coverage": "配套销售",
+      "kind": "假设",
+      "note": "新客排除转化及已有客户",
+      "source": "虚构经营表 C",
+      "asOf": "2025-10-31",
+      "threshold": "留存低于80%",
+      "review": "2026-04-30"
+    },
+    {
+      "id": "K",
+      "coverage": "二期",
+      "kind": "假设",
+      "note": "承诺支付1，其余可撤销",
+      "source": "虚构经营表 K",
+      "asOf": "2025-10-31",
+      "threshold": "延后一个季度",
+      "review": "2026-04-30"
+    }
+  ],
+  "targetGrowth": [
+    25,
+    20,
+    15
+  ],
+  "interim": {
+    "months": 9,
+    "ytdRevenue": 72,
+    "ytdGross": 21,
+    "ytdNet": 8,
+    "recentMonths": 3,
+    "recentRevenue": 27,
+    "remainingMargin": 30,
+    "remainingNetMargin": 11,
+    "priorAnnual": 90,
+    "priorYtd": 60
+  },
+  "capital": {
+    "opening": 60,
+    "priorNopat": 14,
+    "priorInvestment": 7,
+    "netInterest": 0.35,
+    "nonOperating": 0.3
+  },
+  "code": "000000",
+  "currency": "CNY",
+  "availableOn": "2025-10-31",
+  "fiscalYearEnd": "12-31",
+  "scope": "虚构三分部，合并外部收入",
+  "transition": "前三季和上年同期对照，余期假设毛利30%、净利11%，按项目量价与复购推次年。",
+  "demand": "基准"
+}

@@ -1,78 +1,73 @@
 # Equity Research Workflow
 
-<a href="https://github.com/Ashu1855/equity-research-workflow/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Ashu1855/equity-research-workflow/actions/workflows/ci.yml/badge.svg?branch=main"></a> · <a href="https://github.com/Ashu1855/equity-research-workflow/releases/latest">Latest release</a> · Python 3.10+ · [Apache-2.0](LICENSE)
+[中文](README.md) · [Walkthrough](文档/使用教程.md) · [Extended methods](文档/扩展研究.md) · [Sample report](examples/demo/深度分析.md) · [Apache-2.0](LICENSE)
 
-[中文](README.md) · [Worked example](examples/demo/深度分析.md) · [Workflow and tutorial](文档/使用教程.md)
+<a href="https://github.com/Ashu1855/equity-research-workflow/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Ashu1855/equity-research-workflow/actions/workflows/ci.yml/badge.svg?branch=main"></a>　Python 3.10+ · Optional models require Node.js 20+ · This guide follows main
 
-A small, offline toolkit for analysts and AI assistants working with Chinese company reports. Trace a claim to its supporting evidence, check the arithmetic, then revisit the claim using only information recorded by a chosen date.
+**How can volume rise 20% while gross profit falls 20%?** A fictional filter maker sold 200,000 extra units. At the previous margin of CNY 3 each, that added CNY 600,000. The average price fell CNY 1 across 1.2 million units, wiping out the gain and another CNY 600,000.
 
-**Start with a puzzle.** A fictional filter manufacturer sold 20% more units. Gross profit fell from CNY 3 million to CNY 2.4 million. Each unit earned CNY 2 instead of CNY 3. Did a customer negotiate a discount, or did buyers shift toward cheaper models? The accounts show what changed. To distinguish the two explanations, compare prices for the same customer and model after rebates.
+![Gross profit in CNY millions. Prior year 3.00, volume +0.60, price −1.20, current year 2.40.](examples/demo/gross-profit.svg)
 
-![Gross profit in CNY millions. Volume added 0.60 and lower prices cost 1.20, taking gross profit from 3.00 to 2.40.](examples/demo/gross-profit.svg)
+The [source table](examples/demo/原表.csv) establishes a lower average price. Did buyers demand a discount? A [second reader](examples/demo/opinion.json) points out that a shift toward cheaper models would also fit the data. The [revised thesis](examples/demo/case.json) specifies which matched orders and rebates would distinguish the explanations.
 
-| Goal | Start here |
-|---|---|
-| Reproduce the numbers | [Source data](examples/demo/原表.csv) · [Walkthrough](文档/V7研究演练.md) |
-| Guide an AI assistant through eight stages | [Controller](.agents/skills/stock-research/SKILL.md) · [Research method](文档/V7企业研究方法.md) |
-| See when a claim was withdrawn | [Decision history and reading checklist](examples/demo/深度输入清单.md) |
+This toolkit helps analysts, independent researchers and AI assistants keep a record of what they knew, how they calculated it and what would change their minds. Markdown holds the argument. Python checks the numbers, references and timeline. Reports, instructions and most command output are in Chinese.
 
-## What to check before writing
+## Reproduce a change of mind
 
-- Separate purchases from sales. Identify the buyer, the person choosing the product, the contracting party, and the payer. After showing the products, add a [comparable revenue mix](文档/V7公司研究写作.md).
-- Compare alternatives for the same purchase using actual supply, sales footprint, and acceptance criteria. Same-date market cap describes listed peers' size, not product share.
-- Look for relevant brokerage research and check material policies against primary sources. Record what you checked even when you do not cite it. Keep the largest operating effects in the main report and use the [policy note template](模板/政策影响专题模板.md) for detail.
+Download or clone **main** and run these read-only commands from the repository root. The Python standard library is enough. Use python3 if needed and keep the Chinese filenames intact.
 
-## Run the example
-
-Use Python 3.10 or later from the repository root. No account, package installation or network connection is required. Substitute python3 if needed. Keep the Chinese filenames and the manufacturing lens 制造 as written. The reports, skill instructions, headings recognized by the checker and most CLI output are in Chinese.
-
-    python -X utf8 脚本/v7.py doctor
-    python -X utf8 脚本/v7.py plan Demo --mode research --lens 制造
-    python -X utf8 脚本/demo.py
-    python -X utf8 examples/demo/脚本/市场与竞争数据源.py
-    python -X utf8 脚本/check_depth_spec.py examples/demo/深度分析.md --json
-    python -X utf8 -m unittest discover -s tests -v
-
-Expect an empty missing list and eight business lenses. The demo prints the short note. The case script checks three years of accounts and prints turnover ratios and market shares. Amounts in the [source table](examples/demo/原表.csv) are in CNY 10,000, quantities in 10,000 units and unit prices in CNY. All people, transactions and financial data are synthetic.
-
-## How a review works
-
-```mermaid
-flowchart LR
-    A["1 Scope and date"] --> B["2 Accounts"]
-    B --> C["3 Evidence"] --> D["4 Product and buyer"] --> E["5 Competition"]
-    E --> G["7 Review"]
-    B -.-> F["6 Valuation or replay on request"]
-    F --> G
-    G --> H["8 Local report"]
-    G -->|Conflicting evidence| C
+```sh
+python -X utf8 脚本/v7.py doctor
+python -X utf8 脚本/demo.py
+python -X utf8 脚本/v7.py followup examples/demo/深度输入清单.md --as-of 2026-03-31
+python -X utf8 脚本/v7.py followup examples/demo/深度输入清单.md --as-of 2026-04-02
+python -X utf8 脚本/case_review.py check examples/demo/evidence.json examples/demo/sealed.json examples/demo/case.json
 ```
 
-The [controller](.agents/skills/stock-research/SKILL.md) links to eight Markdown guides. An analyst or assistant gathers evidence and writes the report. The CLI prints plans and checks local files. Use research for a full business review, update for new information, product for a single product, audit for a read-only review and qa for a direct answer. Valuation and historical replay have separate modes, valuation and replay.
+Expect an empty `missing` list and a gross profit decline of CNY 600,000. Claim A1 appears under `due` on March 31 and `withdrawn` on April 2. The final command prints the narrower conclusion and the next test. Compare the [dated log](examples/demo/深度输入清单.md) with the [case materials](examples/demo/案例资料.md).
 
-### Check a claim before and after new evidence
+## Choose a research question
 
-    python -X utf8 脚本/v7.py followup examples/demo/深度输入清单.md --as-of 2026-03-31
-    python -X utf8 脚本/v7.py followup examples/demo/深度输入清单.md --as-of 2026-04-02
-    python -X utf8 脚本/v7.py reading examples/demo/深度分析.md
+| Question | Starting point | What to check |
+|---|---|---|
+| How does the business earn cash? | [Eight stages](.agents/skills/stock-research/SKILL.md) · [Methods](文档/V7企业研究方法.md) | Buyer, product, competition and cash conversion |
+| Which supplier could win the next order? | [Industry case](examples/demo/industry.json) · [Worksheet](模板/扩展研究底稿.md) | Qualification, substitutes and evidence against the industry thesis |
+| What could overturn the thesis? | [Evidence](examples/demo/evidence.json) · [Frozen opinion](examples/demo/sealed.json) | Availability dates, disputed claims and triggers |
+| What changed in ownership? | [Synthetic snapshots and tests](tests/test_chips.py) | Share counts, disclosed holders, financing and event windows |
+| What is available to common shareholders? | [Forecast inputs](脚本/model/增长输入.json) · [Reconciliation](examples/demo/valuation.json) | Capacity, investment, cash adjustments and terminal assumptions |
 
-On March 31, A1 is due. On April 2, A1 has been withdrawn and B1 awaits transaction data. Dates filter the recorded history. They cannot authenticate when a row was written. The reading command matches checklist excerpts to line numbers. Questions 15 and 19 still need evidence even though all twenty questions have locations.
+```sh
+python -X utf8 脚本/v7.py plan Demo --mode research --lens 制造
+python -X utf8 脚本/v7.py plan Filters --mode industry
+python -X utf8 脚本/v7.py plan Demo --mode full
+```
 
-### Start a local case
+The standard route covers fundamentals. An industry study can end with no qualifying companies. A full study tests industry assumptions against company evidence and adds ownership, growth and valuation where appropriate. A second reader records an independent view before comparing drafts. Review the forecast before pricing it. The planner lists work for humans or assistants to perform.
 
-    python -X utf8 脚本/v7.py init MyCompany
-    python -X utf8 脚本/v7.py read private/MyCompany/深度分析.md
-    python -X utf8 脚本/v7.py reading private/MyCompany/深度分析.md
-    python -X utf8 脚本/check_depth_spec.py private/MyCompany/深度分析.md --json
+## Check a report
 
-Only init creates the case folder and copies the templates. It refuses to overwrite an existing directory. Fill in the source ledger and report before interpreting the checks. A fresh template will fail the full review. The checker reports 26 required signals and nine advisory ones. Exit codes are 0 for no required omissions, 1 for required omissions and 2 for missing input. Passing cannot validate sources or prove a claim.
+Start with the [report](模板/基本面研究稿.md) and [checklist](模板/深度输入清单模板.md) templates, or pass a new company name to `v7.py init` to create a directory under private/. Existing folders are preserved. The sample below includes 26 mandatory checks, nine prompts and 20 reading questions. Questions 15 and 19 still lack evidence.
 
-## Scope
+```sh
+python -X utf8 examples/demo/脚本/市场与竞争数据源.py
+python -X utf8 脚本/check_depth_spec.py examples/demo/深度分析.md --json
+python -X utf8 脚本/v7.py reading examples/demo/深度分析.md
+python -X utf8 -m unittest discover -s tests -v
+```
 
-The toolkit excludes private research, data acquisition, account integrations and publishing. Git ignores private/ and outputs/ by default. Review any files before sharing them.
+## Optional model exercise
 
-## Contributing and license
+A separate fictional company has three business lines. With Node.js 20+ installed, run both commands directly. No npm dependencies are needed.
 
-See the [contribution guide](CONTRIBUTING.md) for local tests, privacy checks and the CI matrix. Run `python -X utf8 脚本/check_public.py` in a Git checkout to check candidate files. Add `--index` after staging to check the exact Git snapshot. The research demo works without Git.
+```sh
+python -X utf8 脚本/model.py forecast 脚本/model/增长输入.json
+python -X utf8 脚本/model.py value 脚本/model/增长输入.json examples/demo/valuation.json
+```
 
-Licensed under the [Apache License 2.0](LICENSE).
+With base demand, on-time expansion and a 10% discount rate, changing the exit multiple from 10× to 14× moves the result from CNY 13.87 to 18.48 per share. Terminal value accounts for over 80% in both cases. This illustrates sensitivity in one scenario. See the [model guide](文档/扩展研究.md) for the demand and supply matrix and limitations.
+
+## Upgrading from v1.0.0
+
+Use main for the latest tools. Existing V7 commands, the [price and volume exercise](文档/V7研究演练.md), business mix charts and [policy worksheet](模板/政策影响专题模板.md) remain available. New research plans, evidence checks, independent review records, ownership analysis and scenario models are optional additions.
+
+All examples are synthetic. Checks cannot authenticate a source, establish reviewer independence or validate an investment thesis. The project includes no live data, private archives, synchronization or trade execution. Keep source materials in private/ and outputs in outputs/. Review permissions and staged files using the [contribution guide](CONTRIBUTING.md).

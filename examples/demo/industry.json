@@ -1,0 +1,58 @@
+{
+  "author": "模拟主笔甲",
+  "mode": "industry",
+  "scope": "qualitative",
+  "fingerprint": "81b19c380b845d6b66a712878576b501c9f3be2aa029fea8900edf03ab0bcd00",
+  "modules": {
+    "交易边界": {
+      "finding": "只计设备厂验收的同规格一次性滤芯。",
+      "refs": [
+        "M",
+        "P"
+      ]
+    },
+    "采购路径": {
+      "finding": "若第二家通过验收，买方可拆分采购。",
+      "refs": [
+        "P",
+        "M"
+      ]
+    },
+    "替代路径": {
+      "finding": "可清洗路线仍要跨过寿命测试。",
+      "refs": [
+        "M"
+      ]
+    },
+    "机会与缺口": {
+      "finding": "先查认证与复购，不据此新增候选。",
+      "refs": [
+        "M"
+      ]
+    }
+  },
+  "resolution": {
+    "status": "已缩窄",
+    "reason": "把可清洗方案列为条件路径，暂不扣减现有采购。",
+    "refs": [
+      "M"
+    ]
+  },
+  "conclusion": {
+    "finding": "第二供应商已能分单，可清洗路线仍需验证寿命。",
+    "refs": [
+      "M",
+      "P"
+    ]
+  },
+  "tracking": [
+    {
+      "metric": "替代滤芯寿命测试",
+      "upgrade": "通过测试且有实际复购",
+      "falsify": "连续两轮未达到买方寿命要求",
+      "source": "设备厂验收与采购台账",
+      "review": "2026-07-01",
+      "action": "复核一次性滤芯的更换量假设。"
+    }
+  ]
+}

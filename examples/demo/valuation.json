@@ -1,0 +1,166 @@
+{
+  "bridge": {
+    "company": "示例多业务企业（虚构）",
+    "code": "000000",
+    "version": "20251231-v1",
+    "demand": "基准",
+    "scope": "虚构三分部，合并外部收入",
+    "baseYear": 2025,
+    "baseStatus": "估计",
+    "asOf": "2025-12-31",
+    "unit": "亿元",
+    "currency": "CNY",
+    "supply": "plan",
+    "trialHash": "60bd36626898e3269e54f3ac4181714b9e59a4d7e41f44a807ff878c774fa625",
+    "review": "虚构演练，假定普通股独享利润，无债务现金调整，已复算三年",
+    "rows": [
+      {
+        "year": 2026,
+        "demand": "基准",
+        "supply": "plan",
+        "revenue": 110.47553953246702,
+        "engineNet": 12.928924747688436,
+        "engineCash": 5.569958027169043,
+        "ordinary": 12.928924747688436,
+        "cfo": 11.569958027169044,
+        "capex": 6,
+        "available": 5.569958027169043,
+        "profitItems": [
+          {
+            "item": "无优先分配",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "companyItems": [
+          {
+            "item": "无其他公司调整",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "equityItems": [
+          {
+            "item": "无净融资",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "source": "虚构现金表 2026"
+      },
+      {
+        "year": 2027,
+        "demand": "基准",
+        "supply": "plan",
+        "revenue": 125.49779134908415,
+        "engineNet": 14.037536023551066,
+        "engineCash": 10.961742424076816,
+        "ordinary": 14.037536023551066,
+        "cfo": 16.961742424076817,
+        "capex": 6,
+        "available": 10.961742424076816,
+        "profitItems": [
+          {
+            "item": "无优先分配",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "companyItems": [
+          {
+            "item": "无其他公司调整",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "equityItems": [
+          {
+            "item": "无净融资",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "source": "虚构现金表 2027"
+      },
+      {
+        "year": 2028,
+        "demand": "基准",
+        "supply": "plan",
+        "revenue": 140.32847884921725,
+        "engineNet": 15.361392208152573,
+        "engineCash": 12.158344506148264,
+        "ordinary": 15.361392208152573,
+        "cfo": 18.158344506148264,
+        "capex": 6,
+        "available": 12.158344506148264,
+        "profitItems": [
+          {
+            "item": "无优先分配",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "companyItems": [
+          {
+            "item": "无其他公司调整",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "equityItems": [
+          {
+            "item": "无净融资",
+            "amount": 0,
+            "source": "虚构桥表假设"
+          }
+        ],
+        "source": "虚构现金表 2028"
+      }
+    ]
+  },
+  "author": "虚构主笔",
+  "reviewer": "虚构复核人",
+  "approved": true,
+  "valuation": {
+    "schema": "valuation-input-2",
+    "growth": {
+      "baseYear": 2025,
+      "currency": "CNY",
+      "unit": "亿元",
+      "asOf": "2025-12-31"
+    },
+    "asOf": "2025-12-31",
+    "valuationDate": "2025-12-31",
+    "version": "20251231-v1",
+    "shareCapital": {
+      "date": "2025-12-31",
+      "count": 1000000000,
+      "unit": "股",
+      "basis": "固定普通股",
+      "additional": 0,
+      "price": 14,
+      "currency": "CNY",
+      "marketCap": 140,
+      "source": "虚构基期股本及报价",
+      "dilutionSource": "假设无潜在新增股本"
+    },
+    "opening": {
+      "amount": 0,
+      "reason": "假设没有需另计的期初资产"
+    },
+    "method": {
+      "reason": "虚构对照，比较退出倍数和稳定期现金假设",
+      "applicability": "正常化持续经营",
+      "discountPct": 10,
+      "multiples": [
+        10,
+        14
+      ],
+      "sensitivityPct": [
+        12
+      ],
+      "perpetualGrowthPct": 2,
+      "firstStableCash": 11
+    }
+  }
+}

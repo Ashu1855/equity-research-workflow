@@ -1,0 +1,14 @@
+{
+  "evidence": "c95462bd67ba0156bf756d7a308d0e469e8482e83dab076a0675ba42996bc119",
+  "opinion": {
+    "reviewer": "模拟独审乙",
+    "blind": true,
+    "thesis": "平均降价也可能来自低价型号占比上升。",
+    "contrary": "若同客户同规格净价普遍下降，应重估组合解释。",
+    "refs": [
+      "F",
+      "P"
+    ]
+  },
+  "fingerprint": "d41de95fb5eb37cb67cd1948d0d0e3260059a9b11a3c11496a2da612a6b9be09"
+}

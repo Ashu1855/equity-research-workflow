@@ -6,6 +6,7 @@ import re
 import sys
 
 import v7_review as review
+from case_review import ROUTES as EXTENSIONS
 
 SKILLS = ("research", "intake", "financials", "evidence", "business-products",
           "industry-competition", "model-valuation", "review", "delivery")
@@ -52,6 +53,17 @@ def plan(company, lenses, mode=None):
     if mode is None:
         return dict(company=company, guide=skill(0), optional="仅估值或复盘时使用第 6 步",
                     steps=list(map(skill, range(1, 9))), questions=review.questions(lenses))
+    if mode in EXTENSIONS:
+        if lenses and mode == "chips":
+            raise ValueError("筹码任务不含行业问题")
+        return dict(subject=company, guide="文档/扩展研究.md", mode=mode,
+                    modules=EXTENSIONS[mode], questions=review.questions(lenses) if mode != "chips" else {},
+                    scope={
+                        "industry": "只列行业计划。允许无候选，不启动个股、预测或估值。",
+                        "chips": "只列筹码计划。先核股类、股本和资料可用日。",
+                        "growth": "只列增长计划。核对三档需求与供给约束，估值另行处理。",
+                        "full": "只列计划。按授权核适用范围，反方先封存，增长核准后另算估值。",
+                    }[mode])
     sequence, scope = ROUTES[mode]
     if lenses and "5" not in sequence:
         raise ValueError("当前任务不含行业竞争研究，请移除 --lens")
@@ -100,7 +112,7 @@ def main():
     route = sub.add_parser("plan", help="列出阶段与业务问题")
     route.add_argument("company")
     route.add_argument("--lens", action="append", default=[])
-    route.add_argument("--mode", choices=ROUTES, help="省略时列出全部阶段供查阅")
+    route.add_argument("--mode", choices=tuple(ROUTES) + tuple(EXTENSIONS), help="省略时列出全部阶段供查阅")
     follow = sub.add_parser("followup", help="按日期回看判断")
     follow.add_argument("file", type=Path)
     follow.add_argument("--as-of", required=True)
@@ -120,7 +132,10 @@ def main():
     ok = True
     try:
         if args.command == "doctor":
-            files = [review.METHOD, review.WRITING, review.EXAMPLES, *TEMPLATES,
+            files = ["文档/扩展研究.md", "脚本/筹码分析.py", "脚本/model.py",
+                     "脚本/case_review.py", "脚本/model/增长.mjs", "脚本/model/估值.mjs",
+                     "脚本/筹码核算.py", "脚本/model/测算.mjs", "模板/扩展研究底稿.md",
+                     review.METHOD, review.WRITING, review.EXAMPLES, *TEMPLATES,
                      "脚本/demo.py", "examples/demo/原表.csv", "examples/demo/专题研究.md",
                      "examples/demo/深度输入清单.md",
                      "脚本/check_depth_spec.py", *map(skill, range(len(SKILLS)))]

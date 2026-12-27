@@ -4,7 +4,7 @@
 
 ## 复现和测试
 
-在仓库根目录使用 Python 3.10 或以上版本。研究工具只依赖标准库。检查公开范围时还需要 Git。
+在仓库根目录使用 Python 3.10 或以上版本。基本面、台账和筹码只依赖标准库。增长与估值另需 Node.js 20+，未安装时相关测试会跳过。检查公开范围时还需要 Git。
 
     python -X utf8 脚本/v7.py doctor
     python -X utf8 -m unittest discover -s tests -v
@@ -34,6 +34,6 @@
 
 Use synthetic examples. Include OS, Python version, reproduction steps, expected and actual results, and test coverage. Update both READMEs for CLI changes. Before submitting, verify that you have permission to contribute under the [project license](LICENSE).
 
-Run the four commands above from the repository root. The [CI workflow](.github/workflows/ci.yml) runs on pushes, pull requests and manual dispatch, using Ubuntu and Windows with Python 3.10, 3.12 and 3.14. Its token has read access to repository contents. It does not publish artifacts.
+Install Node.js 20+ to include the optional model tests. Run the four commands above from the repository root. The [CI workflow](.github/workflows/ci.yml) runs on pushes, pull requests and manual dispatch, using Ubuntu and Windows with Python 3.10, 3.12 and 3.14. Its token has read access to repository contents. It does not publish artifacts.
 
 Keep source material in private/ and generated files in outputs/. Review each new public path and add its exact entry to .gitignore. Run the public file check before staging, then use --index to inspect the staged snapshot. Review the staged diff and Git identities locally. Pattern checks cannot assess redistribution rights, detect every secret or inspect earlier commits. Never paste private reports, sensitive logs or live credentials into issues or pull requests.

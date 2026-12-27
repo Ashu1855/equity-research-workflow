@@ -49,6 +49,28 @@
 
 !/tests/test_business_mix.py
 
+!/文档/扩展研究.md
+!/模板/扩展研究底稿.md
+!/脚本/筹码分析.py
+!/脚本/筹码核算.py
+!/脚本/case_review.py
+!/脚本/model.py
+!/脚本/model/增长.mjs
+!/脚本/model/增长输入.json
+!/脚本/model/测算.mjs
+!/脚本/model/估值.mjs
+!/脚本/model/增长测试.mjs
+!/tests/test_chips.py
+!/tests/test_extensions.py
+!/examples/demo/case.json
+!/examples/demo/industry.json
+!/examples/demo/evidence.json
+!/examples/demo/industry-evidence.json
+!/examples/demo/opinion.json
+!/examples/demo/sealed.json
+!/examples/demo/industry-sealed.json
+!/examples/demo/valuation.json
+
 .env
 .env.*
 .venv/
