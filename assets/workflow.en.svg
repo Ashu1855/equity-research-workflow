@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Equity research paths</title>
+<desc id="desc">Choose company, industry or combined research. Trace evidence and review competing explanations. Keep a report and a watchlist. Ownership, forecasting and valuation are optional.</desc>
+<style>
+  text { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #171c3e; }
+  .index { fill: #4354c6; font-size: 17px; font-weight: 700; letter-spacing: 1px; }
+  .section { fill: #485371; font-size: 18px; font-weight: 600; }
+  .head { font-size: 23px; font-weight: 700; }
+  .note { font-size: 17px; fill: #43516e; }
+  .option { fill: white; font-size: 20px; font-weight: 650; }
+  .hint { fill: #dee5ff; font-size: 17px; }
+  .blue { stroke: #255edc; }
+  .purple { stroke: #7546d8; }
+  .pink { stroke: #c33877; }
+  .path { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<rect width="960" height="468" rx="18" fill="#f3f5fc"/>
+<path d="M0 359H960V450Q960 468 942 468H18Q0 468 0 450Z" fill="#293995"/>
+<path d="M34 64H926" stroke="#cbd3ec"/>
+<text x="34" y="42" class="index" text-anchor="start">01</text><text x="70" y="42" class="section" text-anchor="start">Choose a scope</text>
+<text x="364" y="42" class="index" text-anchor="start">02</text><text x="400" y="42" class="section" text-anchor="start">Test the thesis</text>
+<text x="691" y="42" class="index" text-anchor="start">03</text><text x="727" y="42" class="section" text-anchor="start">Keep the record</text>
+<g class="path" stroke-width="5">
+  <path class="blue" d="M260 106 H271 C318 106 296 198 354 198 H606 C624 198 625 205 644 205"/>
+  <path class="purple" d="M260 205 H644"/>
+  <path class="pink" d="M260 304 H271 C318 304 296 212 354 212 H606 C624 212 625 205 644 205"/>
+  <path class="purple" d="M644 205 C695 205 666 137 719 137 M644 205 C695 205 666 273 719 273"/>
+</g>
+<g fill="#fff" stroke-width="5">
+<circle cx="260" cy="106" r="8" class="blue"/>
+<circle cx="260" cy="205" r="8" class="purple"/>
+<circle cx="260" cy="304" r="8" class="pink"/>
+</g>
+<text x="34" y="105" class="head" text-anchor="start">Company</text><text x="34" y="134" class="note" text-anchor="start">Products and cash flow</text>
+<text x="34" y="204" class="head" text-anchor="start">Combined</text><text x="34" y="233" class="note" text-anchor="start">Test sector assumptions</text>
+<text x="34" y="303" class="head" text-anchor="start">Industry</text><text x="34" y="332" class="note" text-anchor="start">Buyers and substitutes</text>
+<g class="path" stroke-width="2" stroke="#8b97c5">
+  <path d="M397 160V179 M575 231V249"/>
+</g>
+<g fill="white" stroke="#323e9f" stroke-width="3">
+  <circle cx="397" cy="205" r="23"/>
+  <circle cx="575" cy="205" r="23"/>
+</g>
+<g class="path" stroke="#323e9f" stroke-width="3">
+  <circle cx="394" cy="202" r="8"/><path d="M400 208L408 216"/>
+  <path d="M564 205L572 213L587 197"/>
+</g>
+<text x="364" y="116" class="head" text-anchor="start">Evidence</text>
+<text x="364" y="145" class="note" text-anchor="start">Trace sources and recalculate</text>
+<text x="604" y="274" class="head" text-anchor="end">Independent review</text>
+<text x="604" y="303" class="note" text-anchor="end">Compare independent views</text>
+<g class="path" stroke="#4937aa" stroke-width="2.8">
+  <path d="M713 119H731L741 129V155H713Z M731 119V129H741 M720 137H734 M720 145H730" fill="#f3f5fc"/>
+  <circle cx="727" cy="273" r="16" fill="#f3f5fc"/>
+  <path d="M727 264V274L734 278 M717 253L709 260 M737 253L745 260"/>
+</g>
+<text x="759" y="143" class="head" text-anchor="start">Report</text>
+<text x="706" y="184" class="note" text-anchor="start">Claims and sources</text>
+<text x="759" y="279" class="head" text-anchor="start">Follow-up</text>
+<text x="706" y="320" class="note" text-anchor="start">Triggers and dates</text>
+<g class="path" stroke-width="2" stroke="#acbaff">
+  <path d="M169 383V444 M386 383V444" opacity=".58"/>
+  <path d="M551 413H598L591 406 M598 413L591 420 M732 413H779L772 406 M779 413L772 420"/>
+</g>
+<text x="34" y="421" class="option" text-anchor="start">Optional</text>
+<text x="210" y="407" class="option" text-anchor="start">Ownership</text>
+<text x="210" y="436" class="hint" text-anchor="start">Holder data</text>
+<text x="467" y="421" class="option" text-anchor="middle">Forecast</text>
+<text x="666" y="420" class="hint" text-anchor="middle">Approval</text>
+<text x="859" y="421" class="option" text-anchor="middle">Valuation</text>
+</svg>

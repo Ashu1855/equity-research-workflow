@@ -19,6 +19,8 @@
 !/tests/test_public.py
 !/README.md
 !/README.en.md
+!/assets/workflow.zh.svg
+!/assets/workflow.en.svg
 !/examples/demo/案例资料.md
 !/examples/demo/gross-profit.svg
 !/examples/demo/深度分析.md
