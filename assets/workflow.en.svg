@@ -1,71 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468" role="img" aria-labelledby="title desc" lang="en">
-<title id="title">Equity research paths</title>
-<desc id="desc">Choose company, industry or combined research. Trace evidence and review competing explanations. Keep a report and a watchlist. Ownership, forecasting and valuation are optional.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="724" viewBox="0 0 960 724" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Three research paths and sample outputs</title>
+<desc id="desc">Synthetic data. Reconcile revenue and gross profit, compare procurement routes, and revise a thesis after independent review. Optional examples cover share structure, forecasts and valuation sensitivity.</desc>
 <style>
-  text { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #171c3e; }
-  .index { fill: #4354c6; font-size: 17px; font-weight: 700; letter-spacing: 1px; }
-  .section { fill: #485371; font-size: 18px; font-weight: 600; }
-  .head { font-size: 23px; font-weight: 700; }
-  .note { font-size: 17px; fill: #43516e; }
-  .option { fill: white; font-size: 20px; font-weight: 650; }
-  .hint { fill: #dee5ff; font-size: 17px; }
-  .blue { stroke: #255edc; }
-  .purple { stroke: #7546d8; }
-  .pink { stroke: #c33877; }
-  .path { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  text { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #171c3e; font-size: 18px; font-variant-numeric: tabular-nums; }
+  .label { font-size: 18px; font-weight: 650; fill: #45557c; }
+  .branch { font-size: 23px; font-weight: 700; }
+  .mode { font-family: Consolas, "Liberation Mono", monospace; font-size: 18px; font-weight: 700; }
+  .question { font-size: 20px; font-weight: 700; }
+  .note, .year { font-size: 17px; fill: #43516e; }
+  .amount, .lightnum, .total, .datum { font-size: 18px; font-weight: 650; }
+  .lightnum, .datum, .option { fill: #fff; }
+  .key { fill: #6341b0; font-weight: 700; }
+  .log { font-size: 17px; }
+  .option { font-size: 20px; font-weight: 700; }
+  .hint { fill: #dfe6ff; font-size: 17px; }
+  .ok { font-size: 18px; fill: #a32563; font-weight: 650; }
+  .route { fill: none; stroke: #bf3477; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .big { font-weight: 700; fill: #fff; font-size: 25px; }
 </style>
-<rect width="960" height="468" rx="18" fill="#f3f5fc"/>
-<path d="M0 359H960V450Q960 468 942 468H18Q0 468 0 450Z" fill="#293995"/>
-<path d="M34 64H926" stroke="#cbd3ec"/>
-<text x="34" y="42" class="index" text-anchor="start">01</text><text x="70" y="42" class="section" text-anchor="start">Choose a scope</text>
-<text x="364" y="42" class="index" text-anchor="start">02</text><text x="400" y="42" class="section" text-anchor="start">Test the thesis</text>
-<text x="691" y="42" class="index" text-anchor="start">03</text><text x="727" y="42" class="section" text-anchor="start">Keep the record</text>
-<g class="path" stroke-width="5">
-  <path class="blue" d="M260 106 H271 C318 106 296 198 354 198 H606 C624 198 625 205 644 205"/>
-  <path class="purple" d="M260 205 H644"/>
-  <path class="pink" d="M260 304 H271 C318 304 296 212 354 212 H606 C624 212 625 205 644 205"/>
-  <path class="purple" d="M644 205 C695 205 666 137 719 137 M644 205 C695 205 666 273 719 273"/>
+<rect width="960" height="724" rx="18" fill="#f5f7fe"/>
+<path d="M0 514H960V706Q960 724 942 724H18Q0 724 0 706Z" fill="#293995"/>
+<path d="M26 52H934 M26 206H934 M26 360H934 M478 72V186 M478 226V340 M478 380V494" stroke="#cbd3ec" stroke-width="1.5"/>
+<text x="28" y="34" class="label" text-anchor="start">Scope</text>
+<text x="220" y="34" class="label" text-anchor="start">Questions and analysis</text>
+<text x="504" y="34" class="label" text-anchor="start">Sample outputs</text>
+<text x="930" y="34" class="note" text-anchor="end">Synthetic data throughout</text>
+<g transform="translate(0 52)">
+<rect x="26" y="31" width="5" height="91" rx="2.5" fill="#255edc"/>
+<g transform="translate(48 28)" fill="none" stroke="#255edc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 26H30 M4 19V9H9V19 M13 19V2H18V19 M22 19V6H27V19"/></g>
+<text x="48" y="91" class="branch" text-anchor="start">Company</text>
+<text x="48" y="119" class="mode" style="fill:#255edc">research</text>
+<text x="220" y="53" class="question" text-anchor="start">Why did margins fall?</text>
+<text x="220" y="88" class="note" text-anchor="start">Separate price and volume.</text>
+<text x="220" y="115" class="note" text-anchor="start">Check costs and cash flow.</text>
 </g>
-<g fill="#fff" stroke-width="5">
-<circle cx="260" cy="106" r="8" class="blue"/>
-<circle cx="260" cy="205" r="8" class="purple"/>
-<circle cx="260" cy="304" r="8" class="pink"/>
+<g transform="translate(0 52)">
+<text x="504" y="34" class="total" text-anchor="start">Revenue · CNY m</text>
+<rect x="716" y="20" width="14" height="14" rx="2" fill="#cbdafc"/>
+<text x="737" y="34" class="note" text-anchor="start">Cost</text>
+<rect x="797" y="20" width="14" height="14" rx="2" fill="#2759ca"/>
+<text x="818" y="34" class="note" text-anchor="start">Gross profit</text>
+<g transform="translate(0 54)">
+<text x="504" y="19" class="year" text-anchor="start">2024</text>
+<rect x="563" width="175" height="27" rx="4" fill="#cbdafc"/>
+<rect x="738" width="75" height="27" rx="4" fill="#2759ca"/>
+<text x="650.5" y="20" class="amount" text-anchor="middle">7.0</text>
+<text x="775.5" y="20" class="lightnum" text-anchor="middle">3.0</text>
+<text x="927" y="20" class="total" text-anchor="end">10.0</text></g>
+<g transform="translate(0 95)">
+<text x="504" y="19" class="year" text-anchor="start">2025</text>
+<rect x="563" width="210" height="27" rx="4" fill="#cbdafc"/>
+<rect x="773" width="60" height="27" rx="4" fill="#2759ca"/>
+<text x="668" y="20" class="amount" text-anchor="middle">8.4</text>
+<text x="803" y="20" class="lightnum" text-anchor="middle">2.4</text>
+<text x="927" y="20" class="total" text-anchor="end">10.8</text></g></g>
+<g transform="translate(0 206)">
+<rect x="26" y="31" width="5" height="91" rx="2.5" fill="#b32d6d"/>
+<g transform="translate(48 28)" fill="none" stroke="#b32d6d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14H10Q15 14 15 9T20 4H24 M10 14Q15 14 15 19T20 24H24"/><circle cx="3" cy="14" r="3"/><circle cx="27" cy="4" r="3"/><circle cx="27" cy="24" r="3"/></g>
+<text x="48" y="91" class="branch" text-anchor="start">Industry</text>
+<text x="48" y="119" class="mode" style="fill:#b32d6d">industry</text>
+<text x="220" y="53" class="question" text-anchor="start">Who wins the order?</text>
+<text x="220" y="88" class="note" text-anchor="start">Map procurement choices.</text>
+<text x="220" y="115" class="note" text-anchor="start">Verify actual deliveries.</text>
 </g>
-<text x="34" y="105" class="head" text-anchor="start">Company</text><text x="34" y="134" class="note" text-anchor="start">Products and cash flow</text>
-<text x="34" y="204" class="head" text-anchor="start">Combined</text><text x="34" y="233" class="note" text-anchor="start">Test sector assumptions</text>
-<text x="34" y="303" class="head" text-anchor="start">Industry</text><text x="34" y="332" class="note" text-anchor="start">Buyers and substitutes</text>
-<g class="path" stroke-width="2" stroke="#8b97c5">
-  <path d="M397 160V179 M575 231V249"/>
+<g transform="translate(0 206)">
+<text x="504" y="34" class="total" text-anchor="start">Procurement by qualification stage</text>
+<text x="504" y="97" class="total" text-anchor="start">Buyer</text>
+<path d="M570 90H580Q591 90 591 78V75Q591 63 605 63H614" class="route"/>
+<path d="M580 90Q591 90 591 102V105Q591 117 605 117H614" class="route" stroke-dasharray="5 6"/>
+<circle cx="615" cy="63" r="4.5" fill="#bf3477"/>
+<circle cx="615" cy="117" r="4.5" fill="#f5f7fe" stroke="#bf3477" stroke-width="2.5"/>
+<text x="630" y="69" class="log" text-anchor="start">Second supplier</text>
+<text x="630" y="123" class="log" text-anchor="start">Reusable filter</text>
+<path d="M767 63H799M793 57L799 63L793 69 M767 117H799M793 111L799 117L793 123" class="route" stroke-width="2"/>
+<text x="815" y="69" class="ok" text-anchor="start">Delivered</text>
+<text x="815" y="123" class="note" text-anchor="start">Needs testing</text></g>
+<g transform="translate(0 360)">
+<rect x="26" y="31" width="5" height="91" rx="2.5" fill="#7040c6"/>
+<g transform="translate(48 28)" fill="none" stroke="#7040c6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 6H29L23 0 M29 21H0L6 27 M8 14H20"/></g>
+<text x="48" y="91" class="branch" text-anchor="start">Combined</text>
+<text x="48" y="119" class="mode" style="fill:#7040c6">full</text>
+<text x="220" y="53" class="question" text-anchor="start">Did buyers force a cut?</text>
+<text x="220" y="88" class="note" text-anchor="start">Test claims against sales.</text>
+<text x="220" y="115" class="note" text-anchor="start">Get an independent review.</text>
 </g>
-<g fill="white" stroke="#323e9f" stroke-width="3">
-  <circle cx="397" cy="205" r="23"/>
-  <circle cx="575" cy="205" r="23"/>
+<g transform="translate(0 360)">
+<path d="M515 27V124" stroke="#b6a1ea" stroke-width="2.5"/>
+<g transform="translate(0 33)">
+<circle cx="515" cy="-6" r="5" fill="#f6f7fd" stroke="#7447cb" stroke-width="3"/>
+<text x="535" y="0" class="key" text-anchor="start">Evidence</text>
+<text x="634" y="0" class="log" text-anchor="start">Split orders. Avg price ¥10 → ¥9.</text></g>
+<g transform="translate(0 65)">
+<circle cx="515" cy="-6" r="5" fill="#f6f7fd" stroke="#7447cb" stroke-width="3"/>
+<text x="535" y="0" class="key" text-anchor="start">Objection</text>
+<text x="634" y="0" class="log" text-anchor="start">The product mix may have shifted.</text></g>
+<g transform="translate(0 97)">
+<circle cx="515" cy="-6" r="5" fill="#f6f7fd" stroke="#7447cb" stroke-width="3"/>
+<text x="535" y="0" class="key" text-anchor="start">Revision</text>
+<text x="634" y="0" class="log" text-anchor="start">Drop the flat-price assumption.</text></g>
+<g transform="translate(0 129)">
+<circle cx="515" cy="-6" r="5" fill="#f6f7fd" stroke="#7447cb" stroke-width="3"/>
+<text x="535" y="0" class="key" text-anchor="start">Next test</text>
+<text x="634" y="0" class="log" text-anchor="start">Match prices by buyer and model.</text></g></g>
+<g fill="none" stroke="#8597e4" stroke-width="1.4">
+  <path d="M28 565H932M278 581V700M621 581V700"/>
 </g>
-<g class="path" stroke="#323e9f" stroke-width="3">
-  <circle cx="394" cy="202" r="8"/><path d="M400 208L408 216"/>
-  <path d="M564 205L572 213L587 197"/>
-</g>
-<text x="364" y="116" class="head" text-anchor="start">Evidence</text>
-<text x="364" y="145" class="note" text-anchor="start">Trace sources and recalculate</text>
-<text x="604" y="274" class="head" text-anchor="end">Independent review</text>
-<text x="604" y="303" class="note" text-anchor="end">Compare independent views</text>
-<g class="path" stroke="#4937aa" stroke-width="2.8">
-  <path d="M713 119H731L741 129V155H713Z M731 119V129H741 M720 137H734 M720 145H730" fill="#f3f5fc"/>
-  <circle cx="727" cy="273" r="16" fill="#f3f5fc"/>
-  <path d="M727 264V274L734 278 M717 253L709 260 M737 253L745 260"/>
-</g>
-<text x="759" y="143" class="head" text-anchor="start">Report</text>
-<text x="706" y="184" class="note" text-anchor="start">Claims and sources</text>
-<text x="759" y="279" class="head" text-anchor="start">Follow-up</text>
-<text x="706" y="320" class="note" text-anchor="start">Triggers and dates</text>
-<g class="path" stroke-width="2" stroke="#acbaff">
-  <path d="M169 383V444 M386 383V444" opacity=".58"/>
-  <path d="M551 413H598L591 406 M598 413L591 420 M732 413H779L772 406 M779 413L772 420"/>
-</g>
-<text x="34" y="421" class="option" text-anchor="start">Optional</text>
-<text x="210" y="407" class="option" text-anchor="start">Ownership</text>
-<text x="210" y="436" class="hint" text-anchor="start">Holder data</text>
-<text x="467" y="421" class="option" text-anchor="middle">Forecast</text>
-<text x="666" y="420" class="hint" text-anchor="middle">Approval</text>
-<text x="859" y="421" class="option" text-anchor="middle">Valuation</text>
+<text x="28" y="548" class="option" text-anchor="start">Optional analysis</text>
+<text x="930" y="548" class="hint" text-anchor="end">Other examples  ·  Base demand scenarios  ·  Review forecasts before valuation</text>
+<text x="28" y="602" class="option" text-anchor="start">Share structure</text>
+<circle cx="77" cy="658" r="38" fill="none" stroke="#7385d0" stroke-width="14"/>
+<circle cx="77" cy="658" r="38" fill="none" stroke="#91ebee" stroke-width="14" stroke-dasharray="191.01 47.76" transform="rotate(-90 77 658)"/>
+<text x="77" y="664" class="datum" text-anchor="middle">80%</text>
+<text x="141" y="642" class="hint" text-anchor="start">Unrestricted</text>
+<text x="141" y="669" class="datum" text-anchor="start">8,000 / 10,000</text>
+<text x="141" y="695" class="hint" text-anchor="start">19 Jun 2024</text>
+<text x="304" y="602" class="option" text-anchor="start">Forecast</text>
+<text x="594" y="602" class="hint" text-anchor="end">2028 sales · CNY bn</text>
+<g transform="translate(0 642)">
+<text x="304" y="0" class="hint" text-anchor="start">Plan</text>
+<rect x="378" y="-12" width="140.3" height="12" rx="3" fill="#91ebee"/>
+<text x="594" y="1" class="datum" text-anchor="end">14.03</text></g>
+<g transform="translate(0 670)">
+<text x="304" y="0" class="hint" text-anchor="start">Delay</text>
+<rect x="378" y="-12" width="136.3" height="12" rx="3" fill="#a9bcff"/>
+<text x="594" y="1" class="datum" text-anchor="end">13.63</text></g>
+<g transform="translate(0 698)">
+<text x="304" y="0" class="hint" text-anchor="start">Freeze</text>
+<rect x="378" y="-12" width="123.2" height="12" rx="3" fill="#a9bcff"/>
+<text x="594" y="1" class="datum" text-anchor="end">12.32</text></g>
+<text x="648" y="602" class="option" text-anchor="start">Per share</text>
+<text x="932" y="602" class="hint" text-anchor="end">Plan · 10% discount</text>
+<text x="648" y="644" class="big" text-anchor="start">¥13.87</text>
+<text x="932" y="644" class="big" text-anchor="end">¥18.48</text>
+<path d="M659 662H921" stroke="#91ebee" stroke-width="3"/>
+<circle cx="659" cy="662" r="6" fill="#91ebee"/>
+<circle cx="921" cy="662" r="6" fill="#91ebee"/>
+<text x="648" y="694" class="hint" text-anchor="start">Exit P/E 10×</text>
+<text x="932" y="694" class="hint" text-anchor="end">14×</text>
 </svg>

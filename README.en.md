@@ -4,7 +4,7 @@ An offline toolkit for analysts and AI assistants. Turn company filings and indu
 
 [中文](README.md) · [Walkthrough](文档/使用教程.md) · [Extended methods](文档/扩展研究.md) · <a href="https://github.com/Ashu1855/equity-research-workflow/releases/tag/v1.1.0">v1.1.0 release notes</a>
 
-![Study a company or industry separately, or test industry assumptions against company evidence. Trace sources and review objections independently. Keep a report and follow-up triggers. Ownership and modeling are optional. Review forecasts before valuation.](assets/workflow.en.svg)
+![Synthetic outputs by scope. Company research shows gross profit falling from CNY 3.0m to 2.4m. Industry research distinguishes deliveries from an untested substitute. Independent review drops the flat-price assumption and calls for matched prices. Optional examples cover share structure, three capacity scenarios and per-share values after forecast review.](assets/workflow.en.svg)
 
 ## Choose a research path
 
